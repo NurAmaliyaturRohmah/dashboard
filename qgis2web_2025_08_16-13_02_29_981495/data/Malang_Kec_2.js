@@ -1,0 +1,1 @@
+var json_Malang_Kec_2 = {"type":"FeatureCollection","name":"Malang_Kec_2","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
